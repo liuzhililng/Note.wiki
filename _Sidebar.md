@@ -7,10 +7,8 @@
         try {
             final IActivityManager am = ActivityManager.getService();
             final Configuration config = am.getConfiguration();
-
             config.setLocales(locales);
             config.userSetLocale = true;
-
             am.updatePersistentConfiguration(config);
             // Trigger the dirty bit for the Settings Provider.
             BackupManager.dataChanged("com.android.providers.settings");
