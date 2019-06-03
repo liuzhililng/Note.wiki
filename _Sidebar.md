@@ -1,4 +1,4 @@
-`public static void updateLocales(LocaleList locales) {
+``public static void updateLocales(LocaleList locales) {
         try {
             final IActivityManager am = ActivityManager.getService();
             final Configuration config = am.getConfiguration();
@@ -12,4 +12,4 @@
         } catch (RemoteException e) {
             // Intentionally left blank
         }
-    }`
+    }``
